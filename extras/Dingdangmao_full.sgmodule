@@ -101,7 +101,7 @@ bandeng = type=http-response, pattern=^https?:\/\/mobileapp\.wuyamusic\.com\/pla
 baozouptu = type=http-response, pattern=https?:\/\/api\.intelimeditor\.com\/user\/loginByThirdPlatformApp, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/baozouptu.js, requires-body=true
 bdcloud = type=http-response, pattern=^https?:\/\/pan\.baidu\.com\/(act\/.+\/(activityentry|bchannel|cardwelfare|skin)|rest\/.+\/(membership\/user|pcs\/adv)|feed\/cardinfos|api\/(user\/getinfo|quota|loginstatus|account\/getprivilege)|buy\/ad\/conf|wap\/vip|coins\/taskcenter\/homensr), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/bdcloud.js, requires-body=true
 bdsp = type=http-response, pattern=^https?:\/\/screen-lock\.(sm-check|51wnl-cq)\.com\/userApi\/saveUser.+, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/bdsp.js, requires-body=true
-bending = type=http-response, pattern=^https?:\/\/.*\.oracle\.bendingspoonsapps\.com\/v\d\/(users\/.+|purchases\/verify), script-path=https://raw.githubusercontent.com/chxm102, requires-body=true
+bending = type=http-response, pattern=^https?:\/\/.*\.oracle\.bendingspoonsapps\.com\/v\d\/(users\/.+|purchases\/verify), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/bending.js, requires-body=true
 bizhi = type=http-response, pattern=^https?:\/\/leancloud\.emotionwp\.com\/.+\/(classes|batch\/save), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/bizhi.js, requires-body=true
 bodian = type=http-response, pattern=^https:\/\/bd-api\.kuwo\.cn\/api\/(ucenter\/users|play\/listening\/user|service\/(home\/index|banner\/myPage|advert\/watch)), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/bodian.js, requires-body=true
 bohejiankang = type=http-response, pattern=^https?:\/\/api\.boohee\.com\/app-interface\/.+\/user\/user_info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/bohejiankang.js, requires-body=true
@@ -139,7 +139,7 @@ duitang2 = type=http-response, pattern=^http[s]?:\/\/.*\.duitang\.com\/napi\/peo
 dzhtyqy = type=http-response, pattern=^https?:\/\/iosdzhtyqy\.sanwubeixin\.cn\/ct\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/dzhtyqy.js, requires-body=true
 dzyj = type=http-response, pattern=^https?:\/\/mobile-new\.chinaeew\.cn\/v\d\/order\/apple\/vip, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/dzyj.js, requires-body=true
 elsa = type=http-response, pattern=^https?:\/\/pool\.elsanow\.io\/(user\/api\/v\d\/purchase|entitlement\/api\/v\d\/user\/entitlements), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/elsa.js, requires-body=true
-embycrack-echo = type=http-request, pattern=^https:\/\/mb3admin\.com\/admin\/service(\/registration\/validateDevice|\/appstore\/register|\/registration\/validate|\/registration\/getStatus|\/supporter\/retrievekey), script-path=https://raw.githubusercontent.com/chxm1023/script/main/Rewrite/embycrack.js
+embycrack-echo = type=http-request, pattern=^https:\/\/mb3admin\.com\/admin\/service(\/registration\/validateDevice|\/appstore\/register|\/registration\/validate|\/registration\/getStatus|\/supporter\/retrievekey), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/embycrack.js
 exping = type=http-response, pattern=^https?:\/\/api\.expingworld\.com\/users, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/exping.js, requires-body=true
 fanshuxiaoshuo = type=http-response, pattern=^https:\/\/ggs\.manmeng168\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/fanshuxiaoshuo.js, requires-body=true
 fanyingangqin = type=http-response, pattern=^https?:\/\/gzfanyin\.com\/api\/ums\/getMember, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/fanyingangqin.js, requires-body=true
@@ -157,7 +157,6 @@ fuli = type=http-response, pattern=^https?:\/\/.*\.(eqobc|xonap|kefsww|mpckv)\.c
 fuli-2 = type=http-request, pattern=^https?:\/\/.*\.(eqobc|xonap|kefsww|mpckv)\.com\/api\/app\/media, script-path=https://raw.githubusercontent.com/yqc007/QuantumultX/master/PornVideosCrack.js
 fuli-3 = type=http-request, pattern=^https?:\/\/sjapi\.juqianpu\.com\/api\/(video|app\/play_page), script-path=https://raw.githubusercontent.com/yqc007/QuantumultX/master/PainedBashoCrack.js, requires-body=true
 fuli-4 = type=http-response, pattern=^https?:\/\/.+\/(index|ucp\/index|vod\/(show|reqplay\/)|getGlobalData).+, script-path=https://raw.githubusercontent.com/yqc007/QuantumultX/master/BananaVideoCrack.js, requires-body=true
-fuli-5 = type=http-response, pattern=^https:\/\/files\.(yuchenglw|honghufly)\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/sssp.js, requires-body=true
 gdjp = type=http-response, pattern=^http:\/\/tailor\.tomax\.xyz\/api\/users\/fetch\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/gdjp.js, requires-body=true
 gezhi = type=http-response, pattern=^https?:\/\/diary-id\.sumi\.io\/api\/profile, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/gezhi.js, requires-body=true
 gkbb = type=http-response, pattern=http:\/\/api\.chuangqi\.store\/, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/gkbb.js, requires-body=true
@@ -301,7 +300,7 @@ xtdcfx = type=http-response, pattern=^https?:\/\/apis\.zhangthree\.cn\/vip\/stor
 xxbzdq = type=http-response, pattern=http:\/\/wallpaper\.jingqueyun\.com\/\/index\.php\/\/(user\/getUserInfo|download), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xxbzdq.js, requires-body=true
 xxg = type=http-response, pattern=^https:\/\/xianbeikeji\.com\/daily\/app\/user\/query, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xxg.js, requires-body=true
 xzimu = type=http-response, pattern=http:\/\/apps\.tltgame\.com\/api\/user\/(updateStatus|randomRegister), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xzimu.js, requires-body=true
-xzjhz = type=http-response, pattern=^https:\/\/widget-box-api\.codefuture\.top\/v1\/users\/me, script-path=https://raw.githubusercontent.com/chxm1023/script/main/Rewrite/xzjhz.js, requires-body=true
+xzjhz = type=http-response, pattern=^https:\/\/widget-box-api\.codefuture\.top\/v1\/users\/me, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xzjhz.js, requires-body=true
 yaowangbohe = type=http-response, pattern=^https?:\/\/.*\.whalean\.com\/(poseidon-service\/api\/user|member\/userMemberHomePageV2|hestia-service\/api\/wpUser\/getUserInfo), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yaowangbohe.js, requires-body=true
 ydjl = type=http-response, pattern=^https:\/\/app\.yidiansz\.com\/api\/.+\/app\/user\/info?(.*?)*$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ydjl.js, requires-body=true
 yeguoyuedu = type=http-response, pattern=^https?:\/\/yeguo\.236api\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yeguoyuedu.js, requires-body=true
@@ -318,7 +317,7 @@ yitianyuedu = type=http-response, pattern=^https:\/\/novel\.test\.onedayapp\.cn\
 yiyan = type=http-response, pattern=^https:\/\/app\.yiyan\.art\/yiyan, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yiyan.js, requires-body=true
 yiyujizhang = type=http-response, pattern=^https?:\/\/www\.yiyujizhang\.cn\/yiyujizhang\/vip\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yiyujizhang.js, requires-body=true
 yjb = type=http-response, pattern=^https?:\/\/.*\.yangjibao\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yjb.js, requires-body=true
-yjhh = type=http-response, pattern=^https:\/\/app\.yjai\.art:30108\/painting\/site\/getUserInfo, script-path=https://raw.githubusercontent.com/chxm1023/script/main/Rewrite/yjhh.js, requires-body=true
+yjhh = type=http-response, pattern=^https:\/\/app\.yjai\.art:30108\/painting\/site\/getUserInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yjhh.js, requires-body=true
 yonekura = type=http-response, pattern=^https?:\/\/api\.yonekura\.cn\/.+\/uicommon\/getuser, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yonekura.js, requires-body=true
 youpume = type=http-response, pattern=^https?:\/\/yopu\.co\/api\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/youpume.js, requires-body=true
 ysgs = type=http-response, pattern=^https?:\/\/apps-api\.(lianaishouce|lingege)\.cn\/user\/(public\/login.*|getUserInfo), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ysgs.js, requires-body=true
