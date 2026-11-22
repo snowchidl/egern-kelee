@@ -348,7 +348,7 @@ hmqsy-2 = type=http-response, pattern=^https?:\/\/q12\.tuanyougou\.com, script-p
 slhh = type=http-response, pattern=^https?:\/\/www\.i3zh\.com\/wp-json\/watch-life-net\/.+\/(options|posts), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xcx/slhh.js, requires-body=true
 xiaodaka = type=http-response, pattern=^https:\/\/.*\.sharedaka\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xcx/xiaodaka.js, requires-body=true
 Tiktok = type=http-response, pattern=https?:\/\/.*\.tiktokv\.com\/aweme\/v\d\/(feed|mix\/aweme|aweme\/post|(multi\/)?aweme\/detail|follow\/feed|nearby\/feed|search\/item|general\/search\/single|hot\/search\/video\/list|aweme\/favorite), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/TikTok/Tiktok.js, requires-body=true
-spjx = type=http-request, pattern=^http[s]?:\/\/wbapi\.wbbcv\.com\/api\/app\/vid\/h5\/m3u8\/.+m3u8.+token.*$, script-path=https://raw.githubusercontent.com/WeiRen0/Scripts/main/hls.js
+spjx = type=http-request, pattern=^http[s]?:\/\/wbapi\.wbbcv\.com\/api\/app\/vid\/h5\/m3u8\/.+m3u8.+token.*$, script-path=https://raw.githubusercontent.com/snowchidl/egern-kelee/main/extras/hls_spjx.js
 Nicegram = type=http-request, pattern=https?:\/\/restore-access\.indream\.app\/restoreAccess\?id=\d{5,10}, script-path=https://raw.githubusercontent.com/snowchidl/egern-kelee/main/extras/nicegram_echo.js
 
 [URL Rewrite]
