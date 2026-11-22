@@ -1,0 +1,73 @@
+#!name=番茄小说去广告（小七摘录版）
+#!desc=摘自 SherryBX 小七自用模块中番茄小说相关条目：番茄域名直连与防误杀、穿山甲广告 SDK 拦截｜小九摘录组装
+#!category=去广告
+
+[Rule]
+DOMAIN,api.fqnovel.com,DIRECT
+DOMAIN-WILDCARD,api*-normal.fqnovel.com,DIRECT
+DOMAIN-WILDCARD,api*-normal-*.fqnovel.com,DIRECT
+DOMAIN-WILDCARD,frontier*-toutiao*.fqnovel.com,DIRECT
+DOMAIN-WILDCARD,lf*-reading.fqnovelstatic.com,DIRECT
+DOMAIN-SUFFIX,fqnovelstatic.com,DIRECT
+DOMAIN-SUFFIX,fqnovelpic.com,DIRECT
+DOMAIN-SUFFIX,fqnovelvod.com,DIRECT
+DOMAIN-WILDCARD,pangolin*.snssdk.com,REJECT
+DOMAIN-WILDCARD,*applog*.fqnovel.com,REJECT
+DOMAIN-WILDCARD,mon*-misc*.fqnovel.com,REJECT
+DOMAIN,api-access.pangolin-sdk-toutiao.com,REJECT
+DOMAIN,api-access.pangolin-sdk-toutiao1.com,REJECT
+DOMAIN,api-access.pangolin-sdk-toutiao2.com,REJECT
+DOMAIN,api-access.pangolin-sdk-toutiao3.com,REJECT
+DOMAIN,api-access.pangolin-sdk-toutiao4.com,REJECT
+DOMAIN,api-access.pangolin-sdk-toutiao5.com,REJECT
+DOMAIN,gromore.pangolin-sdk-toutiao.com,REJECT
+DOMAIN,log-api.pangolin-sdk-toutiao-b.com,REJECT
+DOMAIN,log-api.pangolin-sdk-toutiao.com,REJECT
+DOMAIN,pangolin-sdk-toutiao-b.com,REJECT
+DOMAIN,empower.pangolin-sdk-toutiao.com,REJECT
+DOMAIN,pangolin-sdk-toutiao.com,REJECT
+DOMAIN,pangolin-sdk-toutiao1.com,REJECT
+DOMAIN,api-access.pangolin-sdk-toutiao.com.queniuyk.com,REJECT
+DOMAIN-WILDCARD,mon*-misc.fqnovel.com,REJECT
+DOMAIN-WILDCARD,*log*-applog*.fqnovel.com,REJECT
+DOMAIN,pangolin.snssdk.com,REJECT
+DOMAIN,pangolin-hl.snssdk.com,REJECT
+DOMAIN,pangolin-lf.snssdk.com,REJECT
+DOMAIN,pangolin-lq.snssdk.com,REJECT
+DOMAIN,pangolin16.isnssdk.com,REJECT
+DOMAIN,pangolin16.sgsnssdk.com,REJECT
+DOMAIN-WILDCARD,pangolin*,REJECT
+DOMAIN-WILDCARD,mon*-misc-*.fqnovel.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk.*,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.*,REJECT
+DOMAIN-SUFFIX,pangolin-dsp-toutiao.*,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com,REJECT
+DOMAIN-WILDCARD,pangolin-sdk.*,REJECT
+DOMAIN-WILDCARD,pangolin-sdk-toutiao.*,REJECT
+DOMAIN-WILDCARD,pangolin-sdk-toutiao1.*,REJECT
+URL-REGEX,/api/pangolin,REJECT
+DOMAIN-KEYWORD,pangolin,REJECT
+DOMAIN,api-access.pangolin-sdk-toutiao-b.com,REJECT
+DOMAIN-KEYWORD,pangolin-sdk-toutiao,REJECT
+DOMAIN-KEYWORD,pangolin.snssdk.com,REJECT
+AND,((DOMAIN-KEYWORD,pangolin),(DOMAIN-SUFFIX,sgsnssdk.com)),REJECT
+AND,((DOMAIN-KEYWORD,api),(DOMAIN-KEYWORD,pangolin),(DOMAIN-SUFFIX,sgsnssdk.com)),REJECT
+DOMAIN,ether-pack.pangolin-sdk-toutiao.com,REJECT
+DOMAIN-KEYWORD,api-access.pangolin-sdk-toutiao,REJECT
+DOMAIN-KEYWORD,log-api.pangolin-sdk-toutiao,REJECT
+DOMAIN-KEYWORD,log-api.pangolin-sdk-toutiao-b.com,REJECT
+DOMAIN-KEYWORD,log-api.pangolin-sdk-toutiao.com,REJECT
+DOMAIN-KEYWORD,api-access.pangolin-sdk-toutiao.com,REJECT
+DOMAIN,novel.pangolin-sdk-toutiao.com,REJECT
+DOMAIN,mon11-misc.fqnovel.com,REJECT
+
+[URL Rewrite]
+^https?:\/\/.+\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/sdk\/(get_ads|stats|settings)\/ - reject
+^https:\/\/ether-pack\.pangolin-sdk-toutiao\.com\/union\/endcard\/ reject
+(?i)^https?://api-access\.pangolin-sdk-toutiao\.com/api/ad/union/sdk _ reject
+^https?:\/\/api-access\.pangolin-sdk-toutiao[\w-]*\.com\/api\/ad\/union\/sdk\/(stats|settings)\/ - reject
+
+[MITM]
+hostname = %APPEND% *.pstatp.com, *.pstatp.com.*, *.pglstatp-toutiao.com.*, *.pglstatp-toutiao.com, *.i18n-pglstatp.com, *.pangolin-sdk-toutiao.com, api-access.pangolin-sdk-toutiao-b.com, api-access.pangolin-sdk-toutiao*.com, api-access.pangolin-sdk-toutiao.com, api-access.pangolin-sdk-toutiao1.com, api-access.pangolin-sdk-toutiao?.com, ether-pack.pangolin-sdk-toutiao.com, p*.pstatp.com, sf*-fe-tos.pglstatp-toutiao.com, sf3-be-pack.pglstatp-toutiao.com, gromore.pangolin-sdk-toutiao.com, sfd?-fe-tos.pglstatp-toutiao.com, *.pangolin-sdk-toutiao1.com, *.pangolin-sdk-toutiao-b.com
