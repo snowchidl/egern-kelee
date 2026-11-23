@@ -440,20 +440,6 @@ compat_arguments_schema:
     options:
     - 'true'
     - 'false'
-  tab:
-    name: Spotify-移除底栏创建按钮
-    default_value: 'true'
-    description: 此开关控制是否移除底栏创建按钮
-    options:
-    - 'true'
-    - 'false'
-  useractivity:
-    name: Spotify-启用Apple设备接力
-    default_value: 'true'
-    description: 此开关控制是否使用Apple设备接力
-    options:
-    - 'true'
-    - 'false'
   tcbc_enable:
     name: 淘宝-脚本开关
     default_value: 'true'
@@ -15369,19 +15355,6 @@ rewrites:
       body: ''
 # > Spotify
 # hostname = *-spclient.spotify.com, spclient.wg.spotify.com
-- match: (?i:^https:\/\/(?:\w+-spclient|spclient\.wg)\.spotify\.com(?::443)?\/pendragon\/)
-  actions:
-  - respond:
-      status: 200
-      headers:
-        Content-Type: application/json
-      body: '{}'
-- match: (?i:^https:\/\/gae2-spclient\.spotify\.com:443\/ad)
-  actions:
-  - respond:
-      status: 404
-      headers: {}
-      body: ''
 # >>>>>>>>>>>>>>> ✅ T ✅ <<<<<<<<<<<<<<
 # > 台铃智能
 # hostname = www.tailgdd.com
@@ -19728,17 +19701,6 @@ scriptings:
       _hub_enabled: '{{{soul_enable}}}'
 # > Spotify
 # hostname = *-spclient.spotify.com, spclient.wg.spotify.com
-- http_response:
-    name: Protobuf
-    script_url: https://egern.pages.dev/scripts/001ProMax/Surge/Script/Spotify.Crack.Dev.js
-    timeout: 3
-    match: (?i:^https:\/\/(?:\w+-spclient|spclient\.wg)\.spotify\.com(?::443)?\/(?:bootstrap|user-customization-service))
-    body_required: true
-    binary_body: true
-    env:
-      argument: '{"tab":{{{tab}}},"useractivity":{{{useractivity}}}}'
-# > 腾讯新闻
-# hostname = r.inews.qq.com, news.ssp.qq.com
 - http_response:
     name: 腾讯新闻
     script_url: https://egern.pages.dev/scripts/app2smile/rules/js/variants/loon-text-enabled/qq-news.js
