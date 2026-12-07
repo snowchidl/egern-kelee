@@ -1,0 +1,11 @@
+# 规则名称: Telegram DC1/DC3（美国）
+# 来源: rclogs.com TG DC 分流整理 + ASN 归属核对（AS59930 为 TG 美国 ASN）
+
+no_resolve: true
+ip_cidr_set:
+  - 91.108.12.0/22
+  - 149.154.172.0/22
+ip_cidr6_set:
+  - 2001:b28:f23d::/48
+asn_set:
+  - '59930'
