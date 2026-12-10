@@ -1,0 +1,48 @@
+# 规则名称: AI 补充（Repcz AI 规则集未收录的 AI 服务）
+# 维护: 自托管补充集，只收 Repcz AI.yaml 缺失项，含 Muse（LIU 2026-12-10 指定）
+# 说明: 国内 AI（DeepSeek/通义/豆包等）直连可达，不收录，走代理反而绕路
+
+domain_set:
+  - ai.google.com
+  - labs.google.com
+  - sydney.bing.com
+domain_suffix_set:
+  - muse.ai
+  - oaiusercontent.com
+  - claudeusercontent.com
+  - cursor.com
+  - windsurf.com
+  - codeium.com
+  - copilot.microsoft.com
+  - copilot.cloud.microsoft
+  - copilot.github.com
+  - api.githubcopilot.com
+  - mistral.ai
+  - cohere.com
+  - huggingface.co
+  - hf.co
+  - midjourney.com
+  - suno.com
+  - runwayml.com
+  - character.ai
+  - manus.im
+  - you.com
+  - together.ai
+  - together.xyz
+  - fireworks.ai
+  - deepinfra.com
+  - replicate.com
+  - fal.ai
+  - elevenlabs.io
+  - leonardo.ai
+  - ideogram.ai
+  - pika.art
+  - lumalabs.ai
+  - udio.com
+  - stability.ai
+  - civitai.com
+  - phind.com
+  - v0.dev
+  - v0.app
+  - bolt.new
+  - lovable.dev
