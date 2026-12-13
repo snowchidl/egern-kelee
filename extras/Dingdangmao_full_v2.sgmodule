@@ -1,0 +1,458 @@
+#!name=叮当猫原版全集
+#!desc=chxm1023/Rewrite 原仓 330 个脚本全量转制（脚本直连原仓 raw，原作者更新自动跟随）。含 352 条脚本规则、103 条 URL 重写、349 个 MITM 域名。由小九自托管转制，转换清单见仓库说明。
+
+[Script]
+13geapp = type=http-response, pattern=^https?:\/\/(appss|standard)\.(rhinox.*|linhongshi)\.com\/.+\/account\/getAccountInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/13geapp.js, requires-body=true
+360xj = type=http-response, pattern=^https?:\/\/.*\.camera360\.com\/(api\/(order\/purchase|iap\/check-receipt)|v\d\/operational-positions), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/360xj.js, requires-body=true
+40sishi = type=http-response, pattern=^https?:\/\/www\.40sishi\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/40sishi.js, requires-body=true
+4gexj = type=http-response, pattern=^https?:\/\/(purchase-.*-api|user-kaji-api)\.(yiruikecorp|b612kaji|tianyancam)\.com\/v\d\/purchase\/subscription\/subscriber\/status, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/4gexj.js, requires-body=true
+AdGuard = type=http-response, pattern=^https:\/\/mobile-api\.adguard\.org\/api\/.+\/ios_validate_receipt\/(.*?), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/AdGuard.js, requires-body=true
+Agenda = type=http-response, pattern=^https:\/\/accounts\.agenda\.com\/users\/.*\/license, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Agenda.js, requires-body=true
+Aliya = type=http-response, pattern=^https?:\/\/(dream\.intl|api\.helix)\.apitonx\.com\/v\d\/(dream\/users\/me\/entitlement|apple\/users\/fun), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Aliya.js, requires-body=true
+Calendars = type=http-response, pattern=https:\/\/buy\.itunes\.apple\.com\/verifyReceipt, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Calendars.js, requires-body=true
+CamScanner = type=http-response, pattern=^https:\/\/.*\.(intsig\.net|camscanner\.com), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/CamScanner.js, requires-body=true
+Cardify = type=http-response, pattern=^https?:\/\/api-growing\.blynkaiapp\.cn\/v\d\/user, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Cardify.js, requires-body=true
+Cb = type=http-response, pattern=^https:\/\/cubox\.(pro|cc)\/c\/api\/userInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Cb.js, requires-body=true
+Collart = type=http-response, pattern=^https:\/\/iap\.etm\.tech\/receipts, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Collart.js, requires-body=true
+Context = type=http-response, pattern=^https?:\/\/rc\.visionarytech\.ltd\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Context.js, requires-body=true
+Context-2 = type=http-request, pattern=^https?:\/\/rc\.visionarytech\.ltd\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Context.js
+Cookiejz = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Cookiejz.js, requires-body=true
+Craft = type=http-response, pattern=^https?:\/\/(api|docs)\.craft\.do\/(api\/)?(auth\/v\d\/profile|subscription\/(receipt|teams\/get-subscriptions)), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Craft.js, requires-body=true
+DailyArt = type=http-response, pattern=^https?:\/\/api\.getdailyart\.com\/api\/(subscription\/verified|auth\/login|check-logged), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/DailyArt.js, requires-body=true
+DayOne = type=http-response, pattern=^https:\/\/dayone\.app\/api\/v\d\/users, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/DayOne.js, requires-body=true
+DayOne-2 = type=http-response, pattern=^https?:\/\/enrichment-api\.superwall\.com\/api\/v\d\/enrich, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/DayOne.js, requires-body=true
+DeepFaker = type=http-response, pattern=^https?:\/\/api\.deepfaker\.app\/api\/.*, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/DeepFaker.js, requires-body=true
+Diarly = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Diarly.js, requires-body=true
+Drafts = type=http-response, pattern=^https?:\/\/backend\.getdrafts\.com\/api\/v\d\/verification\/(account_status|verify_receipt), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Drafts.js, requires-body=true
+Endel = type=http-response, pattern=^https?:\/\/api-production\.endel\.io\/v\d\/call, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Endel.js, requires-body=true
+Everyday = type=http-response, pattern=^https?:\/\/api\.everyday\.app\/(users|makeIosSubscription), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Everyday.js, requires-body=true
+FT = type=http-response, pattern=^https?:\/\/.*\.cloudfront\.net\/index\.php\/jsapi\/(paywall|get_story_more_info), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/FT.js, requires-body=true
+FaceLab = type=http-response, pattern=^https?:\/\/subscription-api\.lyrebirdstudio\.net\/subscriptions\/apple\/(verify|status|decode-apple-receipt), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/FaceLab.js, requires-body=true
+FaceSwapper = type=http-response, pattern=^https?:\/\/api-.*\.facereplacerext\.com\/api\/rest\/commerce\/integrate\/vip\/perform, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/FaceSwapper.js, requires-body=true
+Felo = type=http-response, pattern=^https?:\/\/translator\.felo\.me\/api\/plan\/current, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Felo.js, requires-body=true
+Flow = type=http-response, pattern=^https?:\/\/.*\.vlognow\.me\/.*-pay\/api\/v\d\/(user\/subscriptions|public\/iap\/receipt\/status), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Flow.js, requires-body=true
+Focos = type=http-response, pattern=^https?:\/\/focos\.oracle\.bendingspoonsapps\.com\/v\d\/(users\/setup|purchases\/verify), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Focos.js, requires-body=true
+Gemini = type=http-response, pattern=^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Gemini.js, requires-body=true
+Glass = type=http-response, pattern=^https?:\/\/glass\.photo\/api\/v\d\/(account|users\/[^\/?]+$|token|membership), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Glass.js, requires-body=true
+Grammarly = type=http-response, pattern=^https?:\/\/.*\.grammarly\.com\/(api\/v\d\/subscription|v\d\/user\/oranonymous), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Grammarly.js, requires-body=true
+Hydra = type=http-response, pattern=^https?:\/\/creaceed\.com\/apis\/appstore\/verifyreceipt, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Hydra.js, requires-body=true
+Hyperweb = type=http-response, pattern=https?:\/\/zy6kcqa01a\.execute-api\.us-east-2\.amazonaws\.com\/prod\/verifyReceipt, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Hyperweb.js, requires-body=true
+IFTTT = type=http-response, pattern=^https?:\/\/ifttt\.com\/api\/v\d\/graph, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/IFTTT.js, requires-body=true
+JavDB = type=http-response, pattern=^https?:\/\/api\.hechuangxinxi\.xyz\/api\/v\d\/(users|startup|ads), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/JavDB.js, requires-body=true
+JavDB-2 = type=http-request, pattern=;^https?:\/\/api\.hechuangxinxi\.xyz\/api\/v\d\/(movies|movie_played), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/JavDB.js
+LinearityCurve = type=http-response, pattern=^https?:\/\/.*\.linearity\.io\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/LinearityCurve.js, requires-body=true
+LinearityCurve-2 = type=http-request, pattern=^https?:\/\/.*\.linearity\.io\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/LinearityCurve.js
+Lingvist = type=http-response, pattern=^https:\/\/.*\.lingvist\.com\/.+\/user\/(sync|services), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Lingvist.js, requires-body=true
+Mixgram = type=http-response, pattern=^https?:\/\/.+\.cloudfunctions\.net\/validateSubscription, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Mixgram.js, requires-body=true
+Mixgram-2 = type=http-response, pattern=^https?:\/\/.+\.appsflyersdk\.com\/api\/v\d\/ios\/validate_subscription, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Mixgram.js, requires-body=true
+Mizframa = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Mizframa.js, requires-body=true
+Moises = type=http-response, pattern=^https?:\/\/api\.moises\.ai\/graphql, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Moises.js, requires-body=true
+MoneyThings = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/MoneyThings.js, requires-body=true
+MoneyThings-2 = type=http-request, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/MoneyThings.js
+Notability = type=http-response, pattern=^https?:\/\/notability\.com\/(global|subscriptions), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Notability.js, requires-body=true
+Noted = type=http-response, pattern=^https?:\/\/(functions|subscription)-api\.notedapp\.io\/(v\d\/purchases\/\d+|api\/verifyReceipt), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Noted.js, requires-body=true
+Pandora = type=http-response, pattern=https:\/\/buy\.itunes\.apple\.com\/verifyReceipt, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Pandora.js, requires-body=true
+Perfect365 = type=http-response, pattern=^https?:\/\/service\.perfect365\.com\/svr\/perfect365\/services, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Perfect365.js, requires-body=true
+PhotoCleaner = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/PhotoCleaner.js, requires-body=true
+PhotoGrid = type=http-response, pattern=^https?:\/\/pgapi\.photogrid\.app\/(v\d\/(ios\/auth|ai\/func)|user), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/PhotoGrid.js, requires-body=true
+PhotoRetouch = type=http-response, pattern=^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/PhotoRetouch.js, requires-body=true
+Pixelup = type=http-response, pattern=^https?:\/\/receipt-verifier\.cdwapi\.com\/receipt, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Pixelup.js, requires-body=true
+PomodoroToDo = type=http-response, pattern=^https?:\/\/www\.focustodo\.net\/v\d+\/user\/(config|expired-d), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/PomodoroToDo.js, requires-body=true
+Prettya = type=http-response, pattern=^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Prettya.js, requires-body=true
+Ps = type=http-response, pattern=^https:\/\/lcs-mobile-cops\.adobe\.io\/(mobile_profile|mobiles\/access_profile), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Ps.js, requires-body=true
+PutApp = type=http-response, pattern=^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/PutApp.js, requires-body=true
+RainViewer = type=http-response, pattern=^https?:\/\/d1hzbu30hrhkoe\.cloudfront\.net\/mobile\/verify\/ios, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/RainViewer.js, requires-body=true
+RawPix = type=http-response, pattern=^https?:\/\/api\.rawpixlive\.com\/api\/(sign\/profile|picture\/checkout|config\/config), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/RawPix.js, requires-body=true
+Reheji = type=http-response, pattern=^https:\/\/api\.(revenuecat|rc-backup)\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Reheji.js, requires-body=true
+Reheji-2 = type=http-request, pattern=^https:\/\/api\.(revenuecat|rc-backup)\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Reheji.js
+Scanner = type=http-response, pattern=^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Scanner.js, requires-body=true
+Slopes = type=http-response, pattern=^https?:\/\/my\.getslopes\.com\/api\/v\d\/account, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Slopes.js, requires-body=true
+SmartGym = type=http-response, pattern=^https?:\/\/api\.smartgymapp\.com\/.+\/explore\/trialWorkouts, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/SmartGym.js, requires-body=true
+SmartGym-2 = type=http-response, pattern=^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/iTunes.js, requires-body=true
+Soar = type=http-response, pattern=^https?:\/\/api\.onepiece\.life\/(auth\/apple\/device-session|me\/activity), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Soar.js, requires-body=true
+StomachBook = type=http-response, pattern=^https?:\/\/bellybook-app-api\.bellybook\.cn\/api\/v\d\/users\/(me|my_useage_info), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/StomachBook.js, requires-body=true
+Syjsq = type=http-response, pattern=^https?:\/\/scibug\.com\/appleSubscriptionValidate$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Syjsq.js, requires-body=true
+TenPercent = type=http-response, pattern=^https:\/\/api\.changecollective\.com\/api\/v\d\/user, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/TenPercent.js, requires-body=true
+TimeTree = type=http-response, pattern=^https?:\/\/api\.timetreeapp\.com\/.+\/user\/subscription, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/TimeTree.js, requires-body=true
+Today = type=http-response, pattern=^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Today.js, requires-body=true
+Tripsy = type=http-response, pattern=^https?:\/\/firstclass\.tripsy\.app\/api\/v\d\/receipt\/update, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Tripsy.js, requires-body=true
+VideoShow = type=http-response, pattern=^https?:\/\/.*\.(videoshowiosglobalserver|enjoy-mobi)\.com\/zone\/.+\/(iosPayClient\/(payVerify|imeiVerify)|startPageAd\/getAds), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/VideoShow.js, requires-body=true
+Vista = type=http-response, pattern=^https?:\/\/open3\.vistastory\.com\/v\d\/api\/(vip|my\/home\/get_home_center|user/pendant|poster\/share_poster|adm\/get_popup_ad|index\/loading_ad), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Vista.js, requires-body=true
+WPS = type=http-response, pattern=^https?:\/\/(vas|account|drive)\.wps\.cn\/(query\/api\/.+\/list_purchase_info|api\/(v\d\/spaces|users\/.+\/overview)), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/WPS.js, requires-body=true
+Wall = type=http-response, pattern=^https?:\/\/billing-ios\.wallpaperscraft\.com\/v\d\/(verify_receipt|products)\/remove_ads, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Wall.js, requires-body=true
+WeiShangBiJi = type=http-response, pattern=^https?:\/\/book\.wetapapp\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/WeiShangBiJi.js, requires-body=true
+Xmind = type=http-response, pattern=^https?:\/\/(?:www\.)?xmind\..*\/.+\/(devices|token\/.+), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Xmind.js, requires-body=true
+adapty = type=http-response, pattern=^https:\/\/api(-cn)?\.adapty(tech(-alt)?)?\.(io|com)\/api\/v\d\/sdk\/(analytics\/profiles|attribution\/asa|purchase\/app-store|in-apps\/(apple\/receipt\/validate|purchase-containers)), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/adapty.js, requires-body=true
+aidoucang = type=http-response, pattern=^https?:\/\/api\.aidoucang\.cn\/api\/me, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/aidoucang.js, requires-body=true
+airdroid = type=http-response, pattern=^https?:\/\/(pay|id-cast)\.airdroid\.cn\/(cast\/getUserPaymentInfo|user\/getuserinfo), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/airdroid.js, requires-body=true
+aituhuihua = type=http-response, pattern=^https?:\/\/kkr-user\.tapque\.com\/kkruserapi\/userOrderInfo\/isVip, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/aituhuihua.js, requires-body=true
+aituiwen = type=http-response, pattern=^https?:\/\/twios\.styleart\.cn, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/aituiwen.js, requires-body=true
+aixiege = type=http-response, pattern=^https?:\/\/apiv2\.somuseai\.com\/userinfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/aixiege.js, requires-body=true
+ajj = type=http-response, pattern=^https?:\/\/api\.open\.loveclip\.site\/UserInfo\/(UserPersonalCoreAsync|GetUserDetail), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ajj.js, requires-body=true
+alidrive = type=http-response, pattern=^https?:\/\/(api|member)\.(aliyundrive|alipan)\.com\/(.+\/(users|activity|user\/get)|((business|apps)\/.+\/users|adrive\/.+\/user)), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/alidrive.js, requires-body=true
+aoruan = type=http-response, pattern=^https?:\/\/.*\.aoscdn\.com\/base\/vip\/client\/authorizations, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/aoruan.js, requires-body=true
+apphud = type=http-response, pattern=^https?:\/\/.*\.apphud\.com\/v\d\/(subscriptions|customers)$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/apphud.js, requires-body=true
+arqjt = type=http-response, pattern=^https?:\/\/.*\.(aoscdn\.com|apsapp\.cn), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/arqjt.js, requires-body=true
+artgo = type=http-response, pattern=http:\/\/api\.artgo\.ltd, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/artgo.js, requires-body=true
+artify = type=http-response, pattern=^https?:\/\/app\.kqwl\.site\/api\/v\d\/user\/install, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/artify.js, requires-body=true
+axjjb = type=http-response, pattern=^https?:\/\/.*\.julanling\.com\/(member|splash_screen\/jjb_splash_screen|switch_my\/vip_banner_info), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/axjjb.js, requires-body=true
+baimiao = type=http-response, pattern=^https?:\/\/baimiao\.uzero\.cn\/api\/.+\/(appLaunchWithUser|getAnnouncement|checkLoginClient), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/baimiao.js, requires-body=true
+bandeng = type=http-response, pattern=^https?:\/\/mobileapp\.wuyamusic\.com\/playmusic-app-server-400\/(vip\/user\/list.+|music\/score\/get2.+|choose\/getmusic|api|app\/swiper), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/bandeng.js, requires-body=true
+baozouptu = type=http-response, pattern=https?:\/\/api\.intelimeditor\.com\/user\/loginByThirdPlatformApp, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/baozouptu.js, requires-body=true
+bdcloud = type=http-response, pattern=^https?:\/\/pan\.baidu\.com\/(act\/.+\/(activityentry|bchannel|cardwelfare|skin)|rest\/.+\/(membership\/user|pcs\/adv)|feed\/cardinfos|api\/(user\/getinfo|quota|loginstatus|account\/getprivilege)|buy\/ad\/conf|wap\/vip|coins\/taskcenter\/homensr), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/bdcloud.js, requires-body=true
+bdsp = type=http-response, pattern=^https?:\/\/screen-lock\.(sm-check|51wnl-cq)\.com\/userApi\/saveUser.+, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/bdsp.js, requires-body=true
+bending = type=http-response, pattern=^https?:\/\/.*\.oracle\.bendingspoonsapps\.com\/v\d\/(users\/.+|purchases\/verify), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/bending.js, requires-body=true
+bizhi = type=http-response, pattern=^https?:\/\/leancloud\.emotionwp\.com\/.+\/(classes|batch\/save), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/bizhi.js, requires-body=true
+bodian = type=http-response, pattern=^https:\/\/bd-api\.kuwo\.cn\/api\/(ucenter\/users|play\/listening\/user|service\/(home\/index|banner\/myPage|advert\/watch)), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/bodian.js, requires-body=true
+bohejiankang = type=http-response, pattern=^https?:\/\/api\.boohee\.com\/app-interface\/.+\/user\/user_info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/bohejiankang.js, requires-body=true
+boom = type=http-response, pattern=^https:\/\/apimboom2\.globaldelight\.net\/itunesreceipt_v2\.php$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/boom.js, requires-body=true
+boring = type=http-response, pattern=^https?:\/\/boringday\.api\.neuronlabs\.art\/v\d\/(order\/(premium|restore)|my\/info), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/boring.js, requires-body=true
+caipu = type=http-response, pattern=^https?:\/\/api.*\.xiangha\.com\/.+\/([Uu]ser\/(getUserData|info)|pay\/home|dish|home\/getUser|school), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/caipu.js, requires-body=true
+caiyun = type=http-response, pattern=^https?:\/\/(biz|wrapper|starplucker)\.(cyapi|caiyunapp)\.(cn|com)\/(.+\/(user\?app_name|activity\?app_name|visitors|operation\/banners|ai\/weather|operation\/homefeatures)|p\/v\d\/(vip_info|user_info|entries|privileges)), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/caiyun.js, requires-body=true
+caiyun-2 = type=http-request, pattern=^https?:\/\/(api|wrapper)\.(cyapi|caiyunapp)\.(cn|com)\/v\d\/(satellite|nafp\/origin_images), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/caiyun.js
+caiyun_svip = type=http-response, pattern=https?:\/\/biz\.caiyunapp\.com\/(membership_rights|v2\/user), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/caiyun_svip.js, requires-body=true
+caiyuntianqi = type=http-response, pattern=^https?:\/\/(ad|biz|wrapper|starplucker)\.cyapi\.cn\/.+\/((activity\?app_name|operation|config|req\?app_name=weather)|v\d\/(trial_card\/info|entries|friend_cards|token\/device)), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/caiyuntianqi.js, requires-body=true
+caiyuntianqi-2 = type=http-response, pattern=^https?:\/\/(biz|wrapper|starplucker)\.cyapi\.cn\/(v\d\/user\?app_name|.+\/v\d\/(vip_info|user_detail)), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/caiyuntianqi.js, requires-body=true
+caiyuntianqi-3 = type=http-request, pattern=^https?:\/\/(api|wrapper)\.cyapi\.cn\/v\d\/(satellite|nafp\/origin_images), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/caiyuntianqi.js
+calendars = type=http-response, pattern=^https:\/\/license\.pdfexpert\.com\/api\/.+\/calendarslite\/subscription\/refresh, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/calendars.js, requires-body=true
+ccjt = type=http-response, pattern=http:\/\/cc\.lzjoy\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ccjt.js, requires-body=true
+changwan = type=http-response, pattern=^https?:\/\/play\.wo1wan\.com\/nextgame\/igwuser\/userinfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/changwan.js, requires-body=true
+chaojizhitu = type=http-response, pattern=^https?:\/\/cn\.iflypix\.com\/api\/user\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/chaojizhitu.js, requires-body=true
+chaoxi = type=http-response, pattern=^https?:\/\/tide-api\.moreless\.io\/v\d\/users\/self, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/chaoxi.js, requires-body=true
+chentuan = type=http-response, pattern=^http[s]?:\/\/api\.chentuanbazi\.cn\/(recharge\/vipRechargeList|user\/userInfo), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/chentuan.js, requires-body=true
+chongrichang = type=http-response, pattern=^https?:\/\/chongrichang-api-new\.eveningperson\.com\/v\d+\/User\/getUserInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/chongrichang.js, requires-body=true
+cloudfront = type=http-response, pattern=^https?:\/\/.*\.cloudfront\.net\/index\.php\/jsapi\/(paywall|get_story_more_info), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/cloudfront.js, requires-body=true
+dashibiji = type=http-response, pattern=^https?:\/\/masterwaynote\.com\/api\.mobile.+\/account\/me, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/dashibiji.js, requires-body=true
+daymore = type=http-response, pattern=^https?:\/\/.*\.execute-api\.ap-northeast-2\.amazonaws\.com\/product\/apple\/receipt, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/daymore.js, requires-body=true
+dbmeterpro = type=http-response, pattern=https:\/\/buy\.itunes\.apple\.com\/verifyReceipt, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/dbmeterpro.js, requires-body=true
+ddbqb = type=http-response, pattern=^https?:\/\/www\.dbbqb\.com\/api\/(refresh\/token|login|sms\/register|user\/expire|orderForm), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ddbqb.js, requires-body=true
+dejianxiaoshuo = type=http-response, pattern=^https:\/\/dj\.palmestore\.com\/zyuc\/api\/user\/accountInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/dejianxiaoshuo.js, requires-body=true
+diancigaoshou = type=http-response, pattern=^https?:\/\/api\.diancigaoshou\.com\/api\/cards\/valid, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/diancigaoshou.js, requires-body=true
+doka = type=http-response, pattern=^https?:\/\/www\.yindoka\.com\/apple\/(vip-detail|check-subscription-status|validate-receipt), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/doka.js, requires-body=true
+douchacha = type=http-response, pattern=^https?:\/\/api\.douchacha\.com\/api\/(user\/info|order\/get_info), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/douchacha.js, requires-body=true
+dsj = type=http-response, pattern=^http[s]?:\/\/(share\.dianshihome\.com\/api\/user\/base\/info|123\.56\.125\.184\/api\/.+\/user\/info|api\.gaoqingdianshi\.com\/api\/ad\/mobile\/config), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/dsj.js, requires-body=true
+dsjnr = type=http-response, pattern=^https:\/\/day-api\.xixitime\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/dsjnr.js, requires-body=true
+dssy = type=http-response, pattern=^https:\/\/dashen.*\.shuiyinyu\.com\/m\/user\/get_user_info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/dssy.js, requires-body=true
+dsxys = type=http-response, pattern=^https?:\/\/43\.248\.103\.10:\d+\/(auth\/(register|me)|bpi_w), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/dsxys.js, requires-body=true
+duitang = type=http-response, pattern=^http[s]?:\/\/.*\.duitang\.com\/napi, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/duitang.js, requires-body=true
+duitang2 = type=http-response, pattern=^http[s]?:\/\/.*\.duitang\.com\/napi\/people\/me, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/duitang2.js, requires-body=true
+dzhtyqy = type=http-response, pattern=^https?:\/\/iosdzhtyqy\.sanwubeixin\.cn\/ct\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/dzhtyqy.js, requires-body=true
+dzyj = type=http-response, pattern=^https?:\/\/mobile-new\.chinaeew\.cn\/v\d\/order\/apple\/vip, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/dzyj.js, requires-body=true
+elsa = type=http-response, pattern=^https?:\/\/pool\.elsanow\.io\/(user\/api\/v\d\/purchase|entitlement\/api\/v\d\/user\/entitlements), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/elsa.js, requires-body=true
+embycrack-echo = type=http-request, pattern=^https:\/\/mb3admin\.com\/admin\/service(\/registration\/validateDevice|\/appstore\/register|\/registration\/validate|\/registration\/getStatus|\/supporter\/retrievekey), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/embycrack.js
+exping = type=http-response, pattern=^https?:\/\/api\.expingworld\.com\/users, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/exping.js, requires-body=true
+fanshuxiaoshuo = type=http-response, pattern=^https:\/\/ggs\.manmeng168\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/fanshuxiaoshuo.js, requires-body=true
+fanyingangqin = type=http-response, pattern=^https?:\/\/gzfanyin\.com\/api\/ums\/getMember, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/fanyingangqin.js, requires-body=true
+fileball = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/fileball.js, requires-body=true
+fileball-2 = type=http-request, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/fileball.js
+fileball-3 = type=http-response, pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v\d\/projects\/.*\/?(.*?)*$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/sjyz.js, requires-body=true
+filmicpro = type=http-response, pattern=^https:\/\/filmicpro\.oracle\.bendingspoonsapps\.com\/v\d\/(users\/setup|purchases\/verify), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/filmicpro.js, requires-body=true
+filmix = type=http-response, pattern=^https?:\/\/appv2\.filmix\.com\.cn\/api\/v\d\/users, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/filmix.js, requires-body=true
+fimo = type=http-response, pattern=^https?:\/\/fimo\.appfimo\.com\/fimo-.*\/(user|apple\/certificate|config|startPopConfig|filmAll), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/fimo.js, requires-body=true
+fitread = type=http-response, pattern=^https?:\/\/api\.fitread\.cn\/api\/User\/CurrentUser, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/fitread.js, requires-body=true
+fk_txj = type=http-response, pattern=^https?:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/fk_txj.js, requires-body=true
+fk_txj-2 = type=http-request, pattern=^https?:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/fk_txj.js
+flowkey = type=http-response, pattern=^https?:\/\/graphql\.flowkey\.com\.cn\/graphql, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/flowkey.js, requires-body=true
+fuli = type=http-response, pattern=^https?:\/\/.*\.(eqobc|xonap|kefsww|mpckv)\.com\/api\/app\/user\/info$, script-path=https://raw.githubusercontent.com/yqc007/QuantumultX/master/PornComicsCrack.js, requires-body=true
+fuli-2 = type=http-request, pattern=^https?:\/\/.*\.(eqobc|xonap|kefsww|mpckv)\.com\/api\/app\/media, script-path=https://raw.githubusercontent.com/yqc007/QuantumultX/master/PornVideosCrack.js
+fuli-3 = type=http-request, pattern=^https?:\/\/sjapi\.juqianpu\.com\/api\/(video|app\/play_page), script-path=https://raw.githubusercontent.com/yqc007/QuantumultX/master/PainedBashoCrack.js, requires-body=true
+fuli-4 = type=http-response, pattern=^https?:\/\/.+\/(index|ucp\/index|vod\/(show|reqplay\/)|getGlobalData).+, script-path=https://raw.githubusercontent.com/yqc007/QuantumultX/master/BananaVideoCrack.js, requires-body=true
+gdjp = type=http-response, pattern=^http:\/\/tailor\.tomax\.xyz\/api\/users\/fetch\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/gdjp.js, requires-body=true
+gezhi = type=http-response, pattern=^https?:\/\/diary-id\.sumi\.io\/api\/profile, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/gezhi.js, requires-body=true
+gkbb = type=http-response, pattern=http:\/\/api\.chuangqi\.store\/, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/gkbb.js, requires-body=true
+gszh = type=http-response, pattern=http:\/\/format-api\.netpock\.com\/api\/user_info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/gszh.js, requires-body=true
+guwendao = type=http-response, pattern=^https?:\/\/.*\.guwendao\.net\/(api\/user\/getVip|router\/user\/getUserInfo), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/guwendao.js, requires-body=true
+gybk = type=http-response, pattern=^https?:\/\/prod\.dengziwl\.com\/light-shadow\/member\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/gybk.js, requires-body=true
+gylwy = type=http-response, pattern=^https?:\/\/www\.ecigrxy\.cn\/api\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yglwy.js, requires-body=true
+hhllq = type=http-response, pattern=^https?:\/\/social-api-public\.lemurbrowser\.com\/api\/payment\/getVIPInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/hhllq.js, requires-body=true
+hlj = type=http-response, pattern=https?:\/\/(api|www)\.hunliji\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/hlj.js, requires-body=true
+huabenxiaoshuo = type=http-response, pattern=https?:\/\/.*\.ihuaben\.com\/(api\/userinfo|book\/app\/(vipReadWaitSeconds|book)|function\/bookservice\/authorInfo), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/huabenxiaoshuo.js, requires-body=true
+hulushike = type=http-response, pattern=^https?:\/\/api-search\.hulusaas\.com\/api\/user\/.*, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/hulushike.js, requires-body=true
+hyzm = type=http-response, pattern=^https:\/\/api\.bluepulse\.cn\/bluepulse-caption-server-front\/api\/v\d\/\/user\/app-vip-info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/hyzm.js, requires-body=true
+ilove = type=http-response, pattern=^https:\/\/service\.ilovepdf\.com\/v1\/user, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ilove.js, requires-body=true
+imagex = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/imagex.js, requires-body=true
+insight = type=http-response, pattern=^https?:\/\/watch\.taotiangou\.cn\/prod-api\/watch\/insight\/userInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/insight.js, requires-body=true
+iscreenfz = type=http-response, pattern=^https?:\/\/cs\.kuso\.xyz\/configs.+, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/iscreenfz.js, requires-body=true
+itranslate = type=http-response, pattern=^https?:\/\/ssl-api\.itranslateapp\.com\/accounts\/.+\/(subscriptions\/verify|marketing\/consent\/status), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/itranslate.js, requires-body=true
+iyftv = type=http-response, pattern=^https?:\/\/api\.iyf\.tv\/api\/user\/getuserinfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/iyftv.js, requires-body=true
+jd_price_lite = type=http-response, pattern=^https?://api\.m\.jd\.com/(client\.action|api)\?functionId=(wareBusiness|serverConfig|basicConfig|lite_wareBusiness|pingou_item), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jd_price_lite.js, requires-body=true
+jgjsq = type=http-response, pattern=^https?:\/\/calc\.kuaicad\.com\/authority\/verify_vip, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jgjsq.js, requires-body=true
+jiakaobaodian = type=http-response, pattern=^https?:\/\/.*\.kakamobi\.cn\/api\/open, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jiakaobaodian.js, requires-body=true
+jijianhuilv = type=http-response, pattern=^https?:\/\/(xremit\.xcurrency|explorer.tratao)\.com\/api\/client\/xtool\/vip, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jijianhuilv.js, requires-body=true
+jjhl = type=http-response, pattern=^https:\/\/explorer\.tratao\.com\/api\/client\/xtool\/vip, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jjhl.js, requires-body=true
+jjsm = type=http-response, pattern=^https:\/\/cn\.czur\.cc\/api\/v\d\/User\/info.+, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jjsm.js, requires-body=true
+jjxrsl = type=http-response, pattern=^https:\/\/api\.hummingbird\.businessreview\.global\/api\/subscriptions\/get_active, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jjxrsl.js, requires-body=true
+jjyc = type=http-response, pattern=^https?:\/\/closet\.jinjian\.tech\/api\/v\d\/(users\/profile|apple_app_store\/resolve_receipt|payments\/orders\/sync_from_apple_app_store), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jjyc.js, requires-body=true
+jsqhd = type=http-response, pattern=^https?:\/\/www\.40sishi\.com\/(list|currency|calculator)\/user\/profile$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jsqhd.js, requires-body=true
+jssmy = type=http-response, pattern=^https:\/\/scanner\.jianse\.tv\/api\/users, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jssmy.js, requires-body=true
+jzwnl = type=http-response, pattern=^https?:\/\/calendarsrv\.iwzwh\.com\/api\/.+\/user\/getvipinfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jzwnl.js, requires-body=true
+jzzwds = type=http-response, pattern=^https?:\/\/zwpp\.wzbz123\.com\/api\/.+\/user\/getzwvipinfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jzzwds.js, requires-body=true
+koan = type=http-response, pattern=^https?:\/\/koan\.bopulab\.cn\/(user\/getBriefByUserIdV3|payment\/iosIap\/receipt), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/koan.js, requires-body=true
+kuaidi100 = type=http-response, pattern=^https?:\/\/.*\.kuaidi100\.com\/(mkt\/courier\/open|open\/test|advertisement), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/kuaidi100.js, requires-body=true
+kuaisushuiyin = type=http-response, pattern=^https?:\/\/api-qsy\.iiitool\.com\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/kuaisushuiyin.js, requires-body=true
+kuake = type=http-response, pattern=^https?:\/\/drive.*\.quark\.cn\/.+\/clouddrive\/(member.+|distribute\/detail.+|capacity\/growth\/info), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/kuake.js, requires-body=true
+kwyy = type=http-response, pattern=^https?:\/\/.*\.(kuwo|lrts)\.(cn|me)\/(a\.p|music\.pay|(vip\/(v2|enc)\/(theme|user\/vip))|(EcomResource|(Mobile)?Ad)Serv(er|ice)).*, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/kwyy.js, requires-body=true
+laihua = type=http-response, pattern=^https?:\/\/laipicapp\.laihua\.com\/session\/new, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/laihua.js, requires-body=true
+lanjiyin = type=http-response, pattern=^https:\/\/(tk|course)\.lanjiyin\.com\.cn, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/lanjiyin.js, requires-body=true
+lento = type=http-response, pattern=^https?:\/\/lentoapp\.com:8081\/getUserMemberShipInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/lento.js, requires-body=true
+lepai = type=http-response, pattern=^https?:\/\/lepai-api\.faceqianyan\.com\/(apple\/product|account\/profile|faceFusion|toolCollection), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/lepai.js, requires-body=true
+lgxj = type=http-response, pattern=^https:\/\/.*\.imendon\.com\/v2\/purchase\/vip\/verification, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/lgxj.js, requires-body=true
+liangjihui = type=http-response, pattern=^https?:\/\/guapi\.liangjihui\.com\/(front\/(quote\/look.+|user\/memberInfo)|api), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/liangjihui.js, requires-body=true
+lispod = type=http-response, pattern=^https?:\/\/api\.lispod\.cn\/api\/User\/CurrentUser, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/lispod.js, requires-body=true
+litekrnavi = type=http-response, pattern=http:\/\/39\.101\.171\.199:8080\/(liteKrnaviDownloadUserData|liteKrnaviCheckToken), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/litekrnavi.js, requires-body=true
+ltsst = type=http-response, pattern=^https?:\/\/www\.1314zhilv\.com\/ltsstnew\/(user.*\/getInfo|guideScenic), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ltsst.js, requires-body=true
+luqijianggushi = type=http-response, pattern=https?:\/\/www\.luqijianggushi\.com\/api, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/luqijianggushi.js, requires-body=true
+luyin = type=http-response, pattern=^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/luyin.js, requires-body=true
+luyinpro = type=http-response, pattern=^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/luyinpro.js, requires-body=true
+luyinzhuanjia = type=http-response, pattern=^http:\/\/luyintu\.cushuikeji\.cn\/tuv2\.(user\/info|order\/comboDuration|home\/activityAlert), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/luyinzhuanjia.js, requires-body=true
+mandu = type=http-response, pattern=^http:\/\/enjoy_reading_pro\.particlethink\.com:8083\/app\/api\/v\d\/user\/is_vip, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/mandu.js, requires-body=true
+mate = type=http-response, pattern=^https:\/\/asia\.gikken\.co\/matesync\/(subscription|login|register_user|check_user), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/mate.js, requires-body=true
+meirikaisang = type=http-response, pattern=http:\/\/www\.edragongame\.com\/api\/resang_api_debug, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/meirikaisang.js, requires-body=true
+mgbd = type=http-response, pattern=^https?:\/\/api-wood\.kaying\.cc\/rest\/user, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/mgbd.js, requires-body=true
+miaojiexi = type=http-response, pattern=^https?:\/\/tcb-api\.tencentcloudapi\.com\/web, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/miaojiexi.js, requires-body=true
+midisz = type=http-response, pattern=^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/midisz.js, requires-body=true
+mingxiangxingqiu = type=http-response, pattern=^https?:\/\/kc\.xinli001\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/mingxiangxingqiu.js, requires-body=true
+mix = type=http-response, pattern=^https?:\/\/cdn-bm\.camera360\.com\/api\/(mix\/(getinfo|purchase|recovery)|iap\/check-receipt), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/mix.js, requires-body=true
+mmbf = type=http-response, pattern=^https?:\/\/www\.luyaolab\.cn\/api\/investment\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/mmbf.js, requires-body=true
+mojics = type=http-response, pattern=^https:\/\/api\.mojidict\.com\/parse\/functions\/getNPrivileges, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/mojics.js, requires-body=true
+mojitianqi = type=http-response, pattern=^https?:\/\/.*\.api\.moji\.com\/(sns\/json\/profile\/get_info_.+|json\/member_new\/homepage_info.+|user\/personal\/json\/profile_.+|flycard\/novice|shortvideo\/.+), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/mojitianqi.js, requires-body=true
+mppmfy = type=http-response, pattern=^https?:\/\/youxifanyizhushou\.com\/ios\/api\/product\/user\/remain\/ios, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/mppmfy.js, requires-body=true
+mtxl = type=http-response, pattern=^https:\/\/api-.*\.meitu\.com\/(.+\/user\/vip_info|user\/show), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/mtxl.js, requires-body=true
+mtxx = type=http-response, pattern=^https?:\/\/((h5|api)\.xiuxiu|api-sub|api\.posters)\.meitu\.com\/.+\/(vip|user|h\d|center|home), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/mtxx.js, requires-body=true
+mtywj = type=http-response, pattern=^https:\/\/www\.skyjos\.cn, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/mtywj.js, requires-body=true
+mygf = type=http-response, pattern=^https?:\/\/moyin-gateway\.moyin\.com\/moyin-account\/v\d\/vip\/status, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/mygf.js, requires-body=true
+myj = type=http-response, pattern=^https?:\/\/ink\.timerecord\.cn\/apis\/app\/trace\/get.*UserInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/myj.js, requires-body=true
+myxj = type=http-response, pattern=^https:\/\/(api|community)\.meiyan\.com\/(vip|v\d)\/(user_center|user_info|user\/(.*?)), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/myxj.js, requires-body=true
+nianlun3 = type=http-response, pattern=^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/nianlun3.js, requires-body=true
+nicegram = type=http-response, pattern=^https?:\/\/(nicegram\.cloud\/api\/v\d\/(user\/info|unblock-feature\/get-settings)|restore-access\.indream\.app\/restoreAccess|api\.mbrx\.app\/v\d\/purchase\/ios\/transaction), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/nicegram.js, requires-body=true
+ningmengqds = type=http-response, pattern=^https?:\/\/fast\.lmfasting\.cn\/api, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ningmengqds.js, requires-body=true
+otterlife = type=http-response, pattern=^https?:\/\/otter-api\.codefuture\.top\/v\d\/user\/current, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/otterlife.js, requires-body=true
+paibanrili = type=http-response, pattern=^https?:\/\/schedule-api\.julanling\.com\/.+\/(get_member_info|vip_detail|get_splash), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/paibanrili.js, requires-body=true
+peiyinxiu = type=http-response, pattern=^https:\/\/iosapi\.peiyinxiu\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/peiyinxiu.js, requires-body=true
+photodance = type=http-response, pattern=^https?:\/\/viart-api\.afunapp\.com\/photodance\/(user_api\/(get_user_info|visitor_login)|order_api\/apple_query), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/photodance.js, requires-body=true
+picsart = type=http-response, pattern=^https?:\/\/api\.meiease\.cn\/shop\/subscription\/(validate|apple\/purchases), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/picsart.js, requires-body=true
+pola = type=http-response, pattern=^https?:\/\/api\.polaxiong\.com\/.+\/payments\/(profiles\/.+\/subscription|appleiap\/receipts\/confirmation), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/pola.js, requires-body=true
+ptj = type=http-response, pattern=https:\/\/buy\.itunes\.apple\.com\/verifyReceipt, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ptj.js, requires-body=true
+qianji = type=http-response, pattern=^https?:\/\/qianji\.xxoojoke\.com\/vip\/configios, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/qianji.js, requires-body=true
+qifu = type=http-response, pattern=^https?:\/\/qifu\.pro\/bapi\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/qifu.js, requires-body=true
+qingtu = type=http-response, pattern=^http[s]s:\/\/purchase-qingtu-api\.b612kaji\.com\/v1\/purchase\/subscription\/subscriber\/status, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/qingtu.js, requires-body=true
+qiyou = type=http-response, pattern=^https?:\/\/api\.qiyou\.cn\/api\/common_bll\/v\d\/(member\/(login_status|mobile_expire_remind)|client_advertisements), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/qiyou.js, requires-body=true
+qnsj = type=http-response, pattern=^https:\/\/.*\.qingning6\.com\/api\/(user\/getUserInfo|team\/teamInfo), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/qnsj.js, requires-body=true
+qonversion = type=http-response, pattern=^https?:\/\/api\.qonversion\.io\/v\d\/user\/(init|purchase), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/qonversion.js, requires-body=true
+qqjsq = type=http-response, pattern=http:\/\/chenghu\.kuaixuanwo\.com\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/qqjsq.js, requires-body=true
+renrenshipin = type=http-response, pattern=^https?:\/\/api\.(hujuvod\.com|qwapp\.top)\/(user\/personal\/information|app\/drama\/page), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/renrenshipin.js, requires-body=true
+replica = type=http-response, pattern=^https?:\/\/api\.apphud\.com\/v1\/subscriptions, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/replica.js, requires-body=true
+rljq = type=http-response, pattern=^https?:\/\/calendar\.aiyohoo\.com\/api\/.+\/(user\/device|calendar\/dev_auth), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/rljq.js, requires-body=true
+rq = type=http-response, pattern=^https:\/\/www\.freshhome\.top, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/rq.js, requires-body=true
+scjy = type=http-response, pattern=^https?:\/\/ouyangxunshufa\.azurewebsites\.net\/JiyunAPI, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/scjy.js, requires-body=true
+shanqiuyuedu = type=http-response, pattern=^http:\/\/(m\.815616\.xyz|175\.178\.52\.149:88)\/api\/v\d\/myinfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/shanqiuyuedu.js, requires-body=true
+shiguangxu = type=http-response, pattern=^https:\/\/api\.weilaizhushou\.com\/base\/user\/vip\/getUserVip, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/shiguangxu.js, requires-body=true
+shimingshizhong = type=http-response, pattern=^https?:\/\/api\.alar\.my\/v\d\/subscription\/sync, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/shimingshizhong.js, requires-body=true
+shuaika = type=http-response, pattern=^https?:\/\/api\.shuaika\.com\/api\/v\d\/vip$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/shuaika.js, requires-body=true
+shuashuati = type=http-response, pattern=^https?:\/\/api\.shuashuati\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/shuashuati.js, requires-body=true
+shuiyin = type=http-response, pattern=https?:\/\/water.*\.yunxiaoguo\.cn\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/shuiyin.js, requires-body=true
+sjql = type=http-response, pattern=https:\/\/buy\.itunes\.apple\.com\/verifyReceipt, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/sjql.js, requires-body=true
+sjrz = type=http-response, pattern=^http:\/\/liujia95\.xyz\/v\d\/user\/(get_user|register), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/sjrz.js, requires-body=true
+slidebox = type=http-response, pattern=^https?:\/\/.*-slidebox-ios-prod\.cloudfunctions\.net\/api_v1, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/slidebox.js, requires-body=true
+snow = type=http-response, pattern=^https?:\/\/.*\.snow\.me\/v\d\/purchase\/subscription\/subscriber\/status, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/snow.js, requires-body=true
+soda = type=http-response, pattern=^https?:\/\/purchase-soda-api\.snow\.me\/v\d\/purchase\/subscription\/subscriber\/status, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/soda.js, requires-body=true
+soutu = type=http-response, pattern=^https?:\/\/.*\.soutushenqi\.com\/(api\/.+\/account\/(token|info)|cykj_community|v\d\/home\/dialog), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/soutu.js, requires-body=true
+splice = type=http-response, pattern=^https?:\/\/splice\.oracle\.bendingspoonsapps\.com\/v\d\/(users\/setup|purchases\/verify), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/splice.js, requires-body=true
+ssfyg = type=http-response, pattern=http:\/\/new\.xslm333\.xyz\/api\/getUserInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ssfyg.js, requires-body=true
+suishouxie = type=http-response, pattern=http:\/\/www\.kkmop\.com\/vipMsg1, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/suishouxie.js, requires-body=true
+tangguo = type=http-response, pattern=^https?:\/\/w\.5hzs\.com\/player\/index, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/tangguo.js, requires-body=true
+ticaiku = type=http-response, pattern=^https?:\/\/app\.txcfgl\.com\/api\/app\/user$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ticaiku.js, requires-body=true
+tiku = type=http-response, pattern=^https?:\/\/(iosapi\.yueshuian|question\.tiku\.cqxcj|base\.cmoe|yyapi\.yayingtk|learn\.cqrry|api\.sryx|api\.meigit|question\.api\.anjiazui|app\.bftk|question\.civil\.shaoeyy)\.(com|top|net).+(common|front\/customer|vip\/getValidTime), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/tiku.js, requires-body=true
+tingshuzhushou = type=http-response, pattern=^https?:\/\/www\.huojiwangluo\.cn\/ting\/user\/.*, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/tingshuzhushou.js, requires-body=true
+tizhongxiaoben = type=http-response, pattern=^https:\/\/api\.jitizhong\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/tizhongxiaoben.js, requires-body=true
+tjzs = type=http-response, pattern=^https?:\/\/film-api\.startupfun\.vip\/api\/v\d\/(wallpaper\/generator|user\/point\/info), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/tjzs.js, requires-body=true
+trancy = type=http-response, pattern=^https?:\/\/api\.trancy\.org\/1\/user\/profile, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/trancy.js, requires-body=true
+tripsy = type=http-response, pattern=^https?:\/\/firstclass\.tripsy\.app\/api\/.+\/receipt\/update, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/tripsy.js, requires-body=true
+ttqjt = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ttqjt.js, requires-body=true
+tuqu = type=http-response, pattern=^https?:\/\/meitu\.minecaller\.com\/api\/users, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/tuqu.js, requires-body=true
+tuzhitong = type=http-response, pattern=^https?:\/\/api\.tuzhitong\.com\/api\/User\/GetUserVipInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/tuzhitong.js, requires-body=true
+uua = type=http-response, pattern=^https?:\/\/(api|m)\.uaa.*\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/uua.js, requires-body=true
+vn = type=http-response, pattern=^https:\/\/api2\.vlognow\.me\/vn-pay\/api\/v1\/public\/iap\/receipt\/status?(.*?)*$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/vn.js, requires-body=true
+vsco = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/vsco.js, requires-body=true
+wacaijizhang = type=http-response, pattern=^https?:\/\/jz\.wacaijizhang\.com\/(api\/(my\/v\d|vipmember\/v\d\/index|usercenter\/userInfo)|jz-activity\/bkk-frontier\/api\/vipmember\/v\d\/index), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/wacaijizhang.js, requires-body=true
+wannianli = type=http-response, pattern=^https?:\/\/.*\.jiemengjia\.com\/(member\/(member_info|pay_verify_new|create_order)|dialogue\/adspace), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/wannianli.js, requires-body=true
+wenzhenbazi = type=http-response, pattern=^https?:\/\/bzpp3\.iwzbz\.com\/api\/.+\/user\/getvipinfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/wenzhenbazi.js, requires-body=true
+wenzhenpaipan = type=http-response, pattern=^https?:\/\/bzpp2\.iwzbz\.com\/api\/.+\/(user\/getvipinfo|User\/getWXPW), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/wenzhenpaipan.js, requires-body=true
+wfzy = type=http-response, pattern=^http:\/\/iosv2\.cjapi\.5fun\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/wfzy.js, requires-body=true
+wlingua = type=http-response, pattern=^https?:\/\/api\.wlingua\.io\/v\d+\/user\/\d+\/meta-course\/\d+\/get$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/wlingua.js, requires-body=true
+woniushuimian = type=http-response, pattern=^https?:\/\/snailsleep\.net\/snail\/v\d\/profile\/get.+, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/woniushuimian.js, requires-body=true
+wordios = type=http-response, pattern=^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/wordios.js, requires-body=true
+wsgj = type=http-response, pattern=^https:\/\/api-v3\.speedtest\.cn\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/wsgj.js, requires-body=true
+wxts = type=http-response, pattern=^https?:\/\/i\.at\.qq\.com\/pay\/memberinfo.+, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/wxts.js, requires-body=true
+wywnds = type=http-response, pattern=^https?:\/\/p\.du\.163\.com\/gain\/readtime\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/wywnds.js, requires-body=true
+xbyj = type=http-response, pattern=^https?:\/\/apiv2\.xiaobeiyangji\.com\/api\/app\/user\/to-vip-invitation, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xbyj.js, requires-body=true
+xdkt = type=http-response, pattern=^https:\/\/api-v2\.xdclass\.net\/api\/account\/v\d\/(detail|login), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xdkt.js, requires-body=true
+xgqd = type=http-response, pattern=https:\/\/buy\.itunes\.apple\.com\/verifyReceipt, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xgqd.js, requires-body=true
+xiangyubizhi = type=http-response, pattern=^https?:\/\/(?:sdk\.)?xiangyubizhi\.com\/(v\d\/front|notify\/ios), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xiangyubizhi.js, requires-body=true
+xiaofangxing = type=http-response, pattern=^https?:\/\/www\.xfx119\.com\/ksVRExamSystem\/validityTerm, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xiaofangxing.js, requires-body=true
+xiaokaobao = type=http-response, pattern=^https?:\/\/www\.119xkb\.com\/api\/(theory|user|index|type|Practical), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xiaokaobao.js, requires-body=true
+xiaomaizaixian = type=http-response, pattern=^https?:\/\/www\.xiaomaigongkao\.com\/AppApi\/(vip|StartPage\/welcome|Member\/indexHangingWindow|Course\/(curriculum|details)), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xiaomaizaixian.js, requires-body=true
+xiaoshishang = type=http-response, pattern=^https?:\/\/kongque\.twan\.cn\/index.+\/admin\/appberrycustomer.+, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xiaoshishang.js, requires-body=true
+xijiangshici = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/(\$RCAnonymousID%)?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xijiangshici.js, requires-body=true
+xinzang = type=http-response, pattern=^https?:\/\/api\.995120\.cn\/mini\/api\/appleplus\/, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xinzang.js, requires-body=true
+xsdg = type=http-response, pattern=^https?:\/\/api\.pixcakeai\.com\/v1\/api\/app\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xsdg.js, requires-body=true
+xtdcfx = type=http-response, pattern=^https?:\/\/apis\.zhangthree\.cn\/vip\/storekit\/purchases\/sync, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xtdcfx.js, requires-body=true
+xxbzdq = type=http-response, pattern=http:\/\/wallpaper\.jingqueyun\.com\/\/index\.php\/\/(user\/getUserInfo|download), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xxbzdq.js, requires-body=true
+xxg = type=http-response, pattern=^https:\/\/xianbeikeji\.com\/daily\/app\/user\/query, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xxg.js, requires-body=true
+xzimu = type=http-response, pattern=http:\/\/apps\.tltgame\.com\/api\/user\/(updateStatus|randomRegister), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xzimu.js, requires-body=true
+xzjhz = type=http-response, pattern=^https:\/\/widget-box-api\.codefuture\.top\/v1\/users\/me, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xzjhz.js, requires-body=true
+yaowangbohe = type=http-response, pattern=^https?:\/\/.*\.whalean\.com\/(poseidon-service\/api\/user|member\/userMemberHomePageV2|hestia-service\/api\/wpUser\/getUserInfo), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yaowangbohe.js, requires-body=true
+ydjl = type=http-response, pattern=^https:\/\/app\.yidiansz\.com\/api\/.+\/app\/user\/info?(.*?)*$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ydjl.js, requires-body=true
+yeguoyuedu = type=http-response, pattern=^https?:\/\/yeguo\.236api\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yeguoyuedu.js, requires-body=true
+yffxzs = type=http-response, pattern=^https?:\/\/.*\.api-hz\.cloudbasefunction\.cn\/functions\/invokeFunction, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yffxzs.js, requires-body=true
+yglwy = type=http-response, pattern=^https?:\/\/www\.ecigrxy\.cn\/api\/(user\/info|login), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yglwy.js, requires-body=true
+yifeijizhang = type=http-response, pattern=^https?:\/\/jz\.jarstones\.com\/api, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yifeijizhang.js, requires-body=true
+yijiankoutu = type=http-response, pattern=^https?:\/\/api\.mattingm\.com\/receipt_api\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yijiankoutu.js, requires-body=true
+yijietu = type=http-response, pattern=^https?:\/\/1jietu\.com\/apiv2\/(user|ad), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yijietu.js, requires-body=true
+yimujizhang = type=http-response, pattern=^https?:\/\/yimuapp\.com:8082\/bookkeeping\/user\/getUserInfoById, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yimujizhang.js, requires-body=true
+yimuqingdan = type=http-response, pattern=^https:\/\/yimutodo\.com\/api\/v\/mtop\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yimuqingdan.js, requires-body=true
+yinpinjianji = type=http-response, pattern=^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yinpinjianji.js, requires-body=true
+yiqilianqin = type=http-response, pattern=^https?:\/\/api\.(.*lianqin.*|mangofuture)\.(com|cn)\/client\/v\d\/(user_vip|my_info), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yiqilianqin.js, requires-body=true
+yitianyuedu = type=http-response, pattern=^https:\/\/novel\.test\.onedayapp\.cn\/login\/sync.+, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yitianyuedu.js, requires-body=true
+yiyan = type=http-response, pattern=^https:\/\/app\.yiyan\.art\/yiyan, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yiyan.js, requires-body=true
+yiyujizhang = type=http-response, pattern=^https?:\/\/www\.yiyujizhang\.cn\/yiyujizhang\/vip\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yiyujizhang.js, requires-body=true
+yjb = type=http-response, pattern=^https?:\/\/.*\.yangjibao\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yjb.js, requires-body=true
+yjhh = type=http-response, pattern=^https:\/\/app\.yjai\.art:30108\/painting\/site\/getUserInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yjhh.js, requires-body=true
+yonekura = type=http-response, pattern=^https?:\/\/api\.yonekura\.cn\/.+\/uicommon\/getuser, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yonekura.js, requires-body=true
+youpume = type=http-response, pattern=^https?:\/\/yopu\.co\/api\/user\/info, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/youpume.js, requires-body=true
+ysgs = type=http-response, pattern=^https?:\/\/apps-api\.(lianaishouce|lingege)\.cn\/user\/(public\/login.*|getUserInfo), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ysgs.js, requires-body=true
+ysxz = type=http-response, pattern=^https?:\/\/www\.yunshangxiezuo\.com\/api\/getAuthenticate, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/ysxz.js, requires-body=true
+yuedujilu = type=http-response, pattern=^https?:\/\/app\.yidiansz\.com\/api\/v\d\/(app\/user\/info|banner), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yuedujilu.js, requires-body=true
+yueduqi = type=http-response, pattern=^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt$, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yueduqi.js, requires-body=true
+yueqi = type=http-response, pattern=^https:\/\/.*api\.quthing\.com\/(.+\/vip|vip|student|user|appearance|background|rest), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yueqi.js, requires-body=true
+yunting = type=http-response, pattern=(^https?:\/\/(ytmsout|ytapi|getway)\.radio\.cn|60\.205\.171\.165)\/(contentBiz|publish|rights|(user|ytsrv\/srv)\/(appUser|webPage)\/getUserInfo|app.+), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/yunting.js, requires-body=true
+zhfqjt = type=http-response, pattern=http:\/\/.*\.dicallapp\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zhfqjt.js, requires-body=true
+zhhst = type=http-response, pattern=^https?:\/\/api\.zihuaai\.com\/v\d\/users, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zhhst.js, requires-body=true
+zhiliao = type=http-response, pattern=^https?:\/\/api\.ivrfun\.com\/pingx\/v\d\/user\/getInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zhiliao.js, requires-body=true
+zhinengzhushou = type=http-response, pattern=^https?:\/\/(www\.kaolahome\.com\/xunnews|cat-revenuecat-qscqkotbrh\.cn-hongkong\.fcapp\.run)\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zhinengzhushou.js, requires-body=true
+zhinengzhushou-2 = type=http-request, pattern=^https?:\/\/(www\.kaolahome\.com\/xunnews|cat-revenuecat-qscqkotbrh\.cn-hongkong\.fcapp\.run)\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zhinengzhushou.js
+zhitu = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/(\$RCAnonymousID%)?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zhitu.js, requires-body=true
+zhuishushenqi = type=http-response, pattern=^https?:\/\/.*\.zhuishushenqi\.com\/(user|charge\/voice\/state|pay\/products|advert_center|push\/pop-config|book\/recommend-pop|api|video\/adConfig|book\/bookshelf.*|activity\/popup\/scenes\/init), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zhuishushenqi.js, requires-body=true
+zidongdianjiqi = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zidongdianjiqi.js, requires-body=true
+zjsg = type=http-response, pattern=^https?:\/\/integral2\.(dasyibalang|zhijiantime)\.com\/.+\/User, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zjsg.js, requires-body=true
+znqdq = type=http-response, pattern=^https?:\/\/qdq\.9sm\.net\/api\/userInfo\/getUserInfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/znqdq.js, requires-body=true
+zpqlds = type=http-response, pattern=^https:\/\/www2\.tigeroom\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zpqlds.js, requires-body=true
+zyqmds = type=http-response, pattern=^https?:\/\/www\.zhouyilive\.com\/qm-api\/nm_user\.php, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zyqmds.js, requires-body=true
+zyyad = type=http-request, pattern=^https?:\/\/.*\.mihuangame\.com\/api\/v\d\/sys\/user\/data, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zyyad.js, requires-body=true
+zyyad-2 = type=http-response, pattern=^https?:\/\/.*\.mihuangame\.com\/(api\/v\d\/sys\/user|toutiaoGame\/ZhaoYunAndADou), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zyyad.js, requires-body=true
+zztx = type=http-response, pattern=^https?:\/\/www\.fuyoutech\.club\/magworld\/member\/status, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/zztx.js, requires-body=true
+donghuatai = type=http-response, pattern=^https?:\/\/comic\.321mh\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xcx/donghuatai.js, requires-body=true
+hmqsy = type=http-response, pattern=^https?:\/\/analysis\.20kaka\.cn\/api\/wechat, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xcx/hmqsy.js, requires-body=true
+hmqsy-2 = type=http-response, pattern=^https?:\/\/q12\.tuanyougou\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xcx/hmqsy.js, requires-body=true
+slhh = type=http-response, pattern=^https?:\/\/www\.i3zh\.com\/wp-json\/watch-life-net\/.+\/(options|posts), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xcx/slhh.js, requires-body=true
+xiaodaka = type=http-response, pattern=^https:\/\/.*\.sharedaka\.com, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/xcx/xiaodaka.js, requires-body=true
+spjx = type=http-request, pattern=^http[s]?:\/\/wbapi\.wbbcv\.com\/api\/app\/vid\/h5\/m3u8\/.+m3u8.+token.*$, script-path=https://raw.githubusercontent.com/snowchidl/egern-kelee/main/extras/hls_spjx.js
+Nicegram = type=http-request, pattern=https?:\/\/restore-access\.indream\.app\/restoreAccess\?id=\d{5,10}, script-path=https://raw.githubusercontent.com/snowchidl/egern-kelee/main/extras/nicegram_echo.js
+
+[URL Rewrite]
+^https?:\/\/ftmailbox\.cn\/ad_impression\/.+ reject-200
+^https:\/\/app-measurement\.com\/config\/app\/(.*?) reject
+^https?:\/\/pay\.kuso\.xyz\/pay\/pay-check reject-200
+^https?:\/\/rich\.kuwo\.cn\/AdService\/kaiping\/.+ reject
+^https?:\/\/.+\.kwcdn\.kuwo\.cn\/star\/upload\/.+ reject
+^https?:\/\/mobilead\.kuwo\.cn\/EcomResourceServer\/Ad reject
+https?:\/\/audiobookpay\.kuwo\.cn/a\.p\?op=get_advertright reject-dict
+https?:\/\/omp-audiobookpay\.lrts\.me\/a\.p\?op=get_advertright reject-dict
+^https?:\/\/.*\.kuwo\.cn\/music\.pay\?uid\=\d+ 302 http://musicpay.kuwo.cn/music.pay?uid=2
+^https:\/\/tk\.lanjiyin\.com\.cn\/img reject
+^https:\/\/ljh\.dianxiaoman\.com\/ljh\/api\/home\/getHomeList reject
+^https?:\/\/.*\.pangolin-sdk-toutiao.*\.com reject
+^https?:\/\/mhjk\.1391\.com reject-200
+^https?:\/\/opencloud\.wostore\.cn reject-200
+^https?:\/\/open\.e\.kuaishou\.com reject-200
+^https?:\/\/mi\.gdt\.qq\.com reject-200
+^https?:\/\/mobads\.baidu\.com reject-200
+^https?:\/\/ios\.bugly\.qq\.com reject-200
+^https?:\/\/sdk\.e\.qq\.com reject-200
+^https?:\/\/analytics\.oceanengine\.com reject-200
+^https:\/\/duckduckgo.com\/\?q=yd\+([^&]+).+ 302 http://dict.youdao.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+yd.+ 302 http://dict.youdao.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=trc\+([^&]+).+ 302 https://translate.google.com/#view=home&op=translate&sl=auto&tl=zh-CN&text=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+trc.+ 302 https://translate.google.com/#view=home&op=translate&sl=auto&tl=zh-CN&text=$1
+^https:\/\/duckduckgo.com\/\?q=tre\+([^&]+).+ 302 https://translate.google.com/#view=home&op=translate&sl=auto&tl=en&text=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+tre.+ 302 https://translate.google.com/#view=home&op=translate&sl=auto&tl=en&text=$1
+^https:\/\/duckduckgo.com\/\?q=trj\+([^&]+).+ 302 https://translate.google.com/#view=home&op=translate&sl=auto&tl=ja&text=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+trj.+ 302 https://translate.google.com/#view=home&op=translate&sl=auto&tl=ja&text=$1
+^https:\/\/duckduckgo.com\/\?q=tt\+([^&]+).+ 302 https://so.toutiao.com/search?keyword=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+tt.+ 302 https://so.toutiao.com/search?keyword=$1
+^https:\/\/duckduckgo.com\/\?q=db\+([^&]+).+ 302 https://m.douban.com/search?query=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+db.+ 302 https://m.douban.com/search?query=$1
+^https:\/\/duckduckgo.com\/\?q=zh\+([^&]+).+ 302 http://www.zhihu.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+zh.+ 302 http://www.zhihu.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=wb\+([^&]+).+ 302 https://s.weibo.com/weibo/$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+wb.+ 302 https://s.weibo.com/weibo/$1
+^https:\/\/duckduckgo.com\/\?q=wx\+([^&]+).+ 302 https://weixin.sogou.com/weixinwap?query=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+wx.+ 302 https://weixin.sogou.com/weixinwap?query=$1
+^https:\/\/duckduckgo.com\/\?q=up\+([^&]+).+ 302 https://unsplash.com/s/photos/$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+up.+ 302 https://unsplash.com/s/photos/$1
+^https:\/\/duckduckgo.com\/\?q=sspai\+([^&]+).+ 302 https://sspai.com/search/post/$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+sspai.+ 302 https://sspai.com/search/post/$1
+^https:\/\/duckduckgo.com\/\?q=ssp\+([^&]+).+ 302 https://www.google.com/search?as_q=$1&as_sitesearch=sspai.com
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+ssp.+ 302 https://www.google.com/search?as_q=$1&as_sitesearch=sspai.com
+^https:\/\/duckduckgo.com\/\?q=tw\+([^&]+).+ 302 https://twitter.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+tw.+ 302 https://twitter.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=gh\+([^&]+).+ 302 https://github.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+gh.+ 302 https://github.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=gu\+([^&]+).+ 302 https://github.com/search?q=$1&type=users
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+gu.+ 302 https://github.com/search?q=$1&type=users
+^https:\/\/duckduckgo.com\/\?q=gc\+([^&]+).+ 302 https://github.com/search?o=desc&q=$1&s=indexed&type=Code
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+gc.+ 302 https://github.com/search?o=desc&q=$1&s=indexed&type=Code
+^https:\/\/duckduckgo.com\/\?q=so\+([^&]+).+ 302 https://stackoverflow.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+so.+ 302 https://stackoverflow.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=se\+([^&]+).+ 302 https://stackexchange.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+se.+ 302 https://stackexchange.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=wa\+([^&]+).+ 302 https://www.wolframalpha.com/input/?i=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+wa.+ 302 https://www.wolframalpha.com/input/?i=$1
+^https:\/\/duckduckgo.com\/\?q=rd\+([^&]+).+ 302 https://www.reddit.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+rd.+ 302 https://www.reddit.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=zdm\+([^&]+).+ 302 https://search.m.smzdm.com/?v=b&s=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+zdm.+ 302 https://search.m.smzdm.com/?v=b&s=$1
+^https:\/\/duckduckgo.com\/\?q=jd\+([^&]+).+ 302 https://so.m.jd.com/ware/search.action?keyword=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+jd.+ 302 https://so.m.jd.com/ware/search.action?keyword=$1
+^https:\/\/duckduckgo.com\/\?q=tb\+([^&]+).+ 302 https://s.m.taobao.com/h5?q=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+tb.+ 302 https://s.m.taobao.com/h5?q=$1
+^https:\/\/duckduckgo.com\/\?q=yt\+([^&]+).+ 302 https://www.youtube.com/results?search_query=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+yt.+ 302 https://www.youtube.com/results?search_query=$1
+^https:\/\/duckduckgo.com\/\?q=bli\+([^&]+).+ 302 https://m.bilibili.com/search?keyword=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+bli.+ 302 https://m.bilibili.com/search?keyword=$1
+^https:\/\/duckduckgo.com\/\?q=gd\+([^&]+).+ 302 https://www.google.com/search?q=%22Google+Drive%22+$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+gd.+ 302 https://www.google.com/search?q=%22Google+Drive%22+$1
+^https:\/\/duckduckgo.com\/\?q=tgd\+([^&]+).+ 302 https://t.me/s/gdurl?q=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+tgd.+ 302 https://t.me/s/gdurl?q=$1
+^https:\/\/duckduckgo.com\/\?q=ph\+([^&]+).+ 302 https://cn.pornhub.com/video/search?search=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+ph.+ 302 https://cn.pornhub.com/video/search?search=$1
+^https:\/\/duckduckgo.com\/\?q=af\+([^&]+).+ 302 https://www.acfun.cn/search?keyword=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+af.+ 302 https://www.acfun.cn/search?keyword=$1
+^https:\/\/duckduckgo.com\/\?q=ys\+([^&]+).+ 302 https://cupfox.app/search?key=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+ys.+ 302 https://cupfox.app/search?key=$1
+^https:\/\/duckduckgo.com\/\?q=cn&.+ 302 https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143465&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=cn&urlDesc=
+^https:\/\/duckduckgo.com\/\?q=hk&.+ 302 https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143463&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=hk&urlDesc=
+^https:\/\/duckduckgo.com\/\?q=tw&.+ 302 https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143470&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=tw&urlDesc=
+^https:\/\/duckduckgo.com\/\?q=us&.+ 302 https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143441&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=us&urlDesc=
+^https:\/\/duckduckgo.com\/\?q=jp&.+ 302 https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143462&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=jp&urlDesc=
+^https:\/\/duckduckgo.com\/\?q=kr&.+ 302 https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143466&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=kr&urlDesc=
+^https:\/\/duckduckgo.com\/\?q=tr&.+ 302 https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143480&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=tr&urlDesc=
+^https:\/\/duckduckgo.com\/\?q=sg&.+ 302 https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143464&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=tr&urlDesc=
+^https:\/\/duckduckgo.com\/\?q=bd\+([^&]+).+ 302 https://www.baidu.com/s?wd=$1
+^https:\/\/duckduckgo.com\/\?q=((.(?!bd))+)\+bd.+ 302 https://www.baidu.com/s?wd=$1
+^https:\/\/duckduckgo.com\/\?q=wk\+([^&]+).+ 302 https://zh.wikipedia.org/wiki/$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+wk.+ 302 https://zh.wikipedia.org/wiki/$1
+^https:\/\/duckduckgo.com\/\?q=wz\+([^&]+).+ 302 https://www.wuzhuiso.com/s?q=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+wz.+ 302 https://www.wuzhuiso.com/s?q=$1
+^https:\/\/duckduckgo.com\/\?q=yh\+([^&]+).+ 302 https://greasyfork.org/zh-CN/scripts?q=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+yh.+ 302 https://greasyfork.org/zh-CN/scripts?q=$1
+^https:\/\/duckduckgo.com\/\?q=gi\+([^&]+).+ 302 https://www.google.com/search?&tbm=isch&q=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+gi.+ 302 https://www.google.com/search?&tbm=isch&q=$1
+^https:\/\/duckduckgo.com\/\?q=by\+([^&]+).+ 302 https://www.bing.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+by.+ 302 https://www.bing.com/search?q=$1
+^https:\/\/duckduckgo.com\/\?q=ios\+([^&]+).+ 302 https://www.qimai.cn/search/index/search/$1
+^https:\/\/duckduckgo.com\/\?q=([^+]+)\+ios.+ 302 https://www.qimai.cn/search/index/search/$1
+^https:\/\/duckduckgo.com\/\?q=([^&]+).+ 302 https://www.google.com/search?q=$1
+
+[MITM]
+hostname = %APPEND% *-api.notedapp.io, *-slidebox-ios-prod.cloudfunctions.net, *.airdroid.cn, *.akamaihd.net, *.alipan.com, *.aliyundrive.com, *.aoscdn.com, *.api-hz.cloudbasefunction.cn, *.api.hbo.com, *.api.moji.com, *.apphud.com, *.appsflyersdk.com, *.apsapp.cn, *.avi-cdn.net, *.caiyunapp.com, *.camera360.com, *.camscanner.com, *.cbsaavideo.com, *.cbsivideo.com, *.cloudfront.net, *.cloudfunctions.net, *.cyapi.cn, *.dicallapp.com, *.duitang.com, *.enjoy-mobi.com, *.execute-api.ap-northeast-2.amazonaws.com, *.grammarly.com, *.guwendao.net, *.hbomaxcdn.com, *.huluim.com, *.hunliji.com, *.ihuaben.com, *.imendon.com, *.intsig.net, *.jiemengjia.com, *.julanling.com, *.kakamobi.cn, *.kuaidi100.com, *.kuwo.cn, *.kwcdn.kuwo.cn, *.lanjiyin.com.cn, *.linearity.io, *.lingvist.com, *.lrts.me, *.media.dssott.com, *.media.starott.com, *.meiyan.com, *.mihuangame.com, *.nflxvideo.net, *.oracle.bendingspoonsapps.com, *.pangolin-sdk-toutiao*.com, *.qingning6.com, *.radio.cn, *.rhinox*.com, *.sharedaka.com, *.snow.me, *.soutushenqi.com, *.uaa*.com, *.videoshowiosglobalserver.com, *.vlognow.me, *.whalean.com, *.wps.cn, *.xiangha.com, *.xiuxiu.meitu.com, *.yangjibao.com, *.youtube.com, *.zhuishushenqi.com, *api.quthing.com, *xmind., 1jietu.com, 43.248.103.10, 60.205.171.165, accounts.agenda.com, analysis.20kaka.cn, analytics.oceanengine.com, api*.adapty*.io, api*.adaptytech*.com, api-*.facereplacerext.com, api-*.meitu.com, api-growing.blynkaiapp.cn, api-production.endel.io, api-qsy.iiitool.com, api-search.hulusaas.com, api-sub.meitu.com, api-v2.xdclass.net, api-v3.speedtest.cn, api-wood.kaying.cc, api.*lianqin*., api.995120.cn, api.aidoucang.cn, api.alar.my, api.apphud.com, api.bluepulse.cn, api.boohee.com, api.changecollective.com, api.chentuanbazi.cn, api.chuangqi.store, api.craft.do, api.deepfaker.app, api.diancigaoshou.com, api.douchacha.com, api.everyday.app, api.expingworld.com, api.fitread.cn, api.gaoqingdianshi.com, api.getdailyart.com, api.hechuangxinxi.xyz, api.helix.apitonx.com, api.hujuvod.com, api.hummingbird.businessreview.global, api.intelimeditor.com, api.ivrfun.com, api.iyf.tv, api.jitizhong.com, api.lispod.cn, api.m.jd.com, api.mangofuture.cn, api.mattingm.com, api.mbrx.app, api.meiease.cn, api.meigit.com, api.moises.ai, api.mojidict.com, api.onepiece.life, api.open.loveclip.site, api.pixcakeai.com, api.polaxiong.com, api.posters.meitu.com, api.qiyou.cn, api.qonversion.io, api.qwapp.top, api.rawpixlive.com, api.rc-backup.com, api.revenuecat.com, api.shuaika.com, api.shuashuati.com, api.smartgymapp.com, api.sryx.net, api.timetreeapp.com, api.trancy.org, api.tuzhitong.com, api.weilaizhushou.com, api.wlingua.io, api.yonekura.cn, api.zihuaai.com, api2.vlognow.me, apimboom2.globaldelight.net, apis.zhangthree.cn, apiv2.somuseai.com, apiv2.xiaobeiyangji.com, app-measurement.com, app.bftk.com.cn, app.kqwl.site, app.txcfgl.com, app.yidiansz.com, app.yiyan.art, app.yjai.art, apps-api.lianaishouce.cn, apps-api.lingege.cn, apps.tltgame.com, appss.linhongshi.com, appv2.filmix.com.cn, asia.gikken.co, backend.getdrafts.com, baimiao.uzero.cn, base.cmoe.top, bd-api.kuwo.cn, bellybook-app-api.bellybook.cn, billing-ios.wallpaperscraft.com, biz.caiyunapp.com, book.wetapapp.com, boringday.api.neuronlabs.art, buy.itunes.apple.com, bzpp2.iwzbz.com, bzpp3.iwzbz.com, calc.kuaicad.com, calendar.aiyohoo.com, calendarsrv.iwzwh.com, cat-revenuecat-qscqkotbrh.cn-hongkong.fcapp.run, cc.lzjoy.com, cdn-bm.camera360.com, chongrichang-api-new.eveningperson.com, closet.jinjian.tech, cn.czur.cc, cn.iflypix.com, comic.321mh.com, creaceed.com, cs.kuso.xyz, cubox., d1hzbu30hrhkoe.cloudfront.net, dashen*.shuiyinyu.com, day-api.xixitime.com, dayone.app, diary-id.sumi.io, dj.palmestore.com, dream.intl.apitonx.com, drive*.quark.cn, enrichment-api.superwall.com, explorer.tratao.com, fast.lmfasting.cn, files.*.com, film-api.startupfun.vip, filmicpro.oracle.bendingspoonsapps.com, fimo.appfimo.com, firebaseremoteconfig.googleapis.com, firstclass.tripsy.app, focos.oracle.bendingspoonsapps.com, format-api.netpock.com, ftmailbox.cn, ggs.manmeng168.com, glass.photo, graphql.flowkey.com.cn, guapi.liangjihui.com, gzfanyin.com, i.at.qq.com, iap.etm.tech, ifttt.com, ink.timerecord.cn, integral2.*.com, ios.bugly.qq.com, iosapi.peiyinxiu.com, iosapi.yueshuian.com, iosdzhtyqy.sanwubeixin.cn, iosv2.cjapi.5fun.com, jz.jarstones.com, jz.wacaijizhang.com, kc.xinli001.com, kkr-user.tapque.com, koan.bopulab.cn, kongque.twan.cn, laipicapp.laihua.com, lcs-mobile-cops.adobe.io, leancloud.emotionwp.com, learn.cqrry.com, lentoapp.com, lepai-api.faceqianyan.com, license.pdfexpert.com, liujia95.xyz, ljh.dianxiaoman.com, luyintu.cushuikeji.cn, m.815616.xyz, masterwaynote.com, mb3admin.com, meitu.minecaller.com, mhjk.1391.com, mi.gdt.qq.com, mobads.baidu.com, mobile-api.adguard.org, mobile-new.chinaeew.cn, mobileapp.wuyamusic.com, moyin-gateway.moyin.com, my.getslopes.com, new.xslm333.xyz, nicegram.cloud, notability.com, novel.test.onedayapp.cn, o0o0plpl11.xinai99.com, open.e.kuaishou.com, open3.vistastory.com, opencloud.wostore.cn, opzzy.kefsww.com, otter-api.codefuture.top, ouyangxunshufa.azurewebsites.net, p.du.163.com, pan.baidu.com, pgapi.photogrid.app, play.wo1wan.com, pool.elsanow.io, prod.dengziwl.com, purchase-*-api.*.com, purchase-qingtu-api.b612kaji.com, purchase-soda-api.snow.me, q12.tuanyougou.com, qdq.9sm.net, qianji.xxoojoke.com, qifu.pro, question.api.anjiazui.com, question.civil.shaoeyy.com, question.tiku.cqxcj.top, rc.visionarytech.ltd, receipt-verifier.cdwapi.com, restore-access.indream.app, scanner.jianse.tv, schedule-api.julanling.com, scibug.com, screen-lock.*.com, sdk.e.qq.com, sdk.xiangyubizhi.com, service.ilovepdf.com, service.perfect365.com, share.dianshihome.com, sjapi.juqianpu.com, snailsleep.net, social-api-public.lemurbrowser.com, splice.oracle.bendingspoonsapps.com, ssl-api.itranslateapp.com, subscription-api.lyrebirdstudio.net, tailor.tomax.xyz, tcb-api.tencentcloudapi.com, tide-api.moreless.io, tqrbq.mpckv.com, translator.felo.me, twios.styleart.cn, user-kaji-api.b612kaji.com, viart-api.afunapp.com, w.5hzs.com, wallpaper.jingqueyun.com, watch.taotiangou.cn, water*.yunxiaoguo.cn, wbapi.wbbcv.com, widget-box-api.codefuture.top, www.119xkb.com, www.1314zhilv.com, www.40sishi.com, www.dbbqb.com, www.ecigrxy.cn, www.focustodo.net, www.freshhome.top, www.fuyoutech.club, www.huojiwangluo.cn, www.i3zh.com, www.kaolahome.com, www.kkmop.com, www.luqijianggushi.com, www.luyaolab.cn, www.skyjos.cn, www.xfx119.com, www.xiaomaigongkao.com, www.yindoka.com, www.yiyujizhang.cn, www.yunshangxiezuo.com, www.zhouyilive.com, www2.tigeroom.com, xianbeikeji.com, xiangyubizhi.com, xnour.xonap.com, xremit.xcurrency.com, yeguo.236api.com, yimuapp.com, yimutodo.com, yopu.co, youxifanyizhushou.com, yyapi.yayingtk.com, zjgeo.eqobc.com, zwpp.wzbz123.com, zy6kcqa01a.execute-api.us-east-2.amazonaws.com
