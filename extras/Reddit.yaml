@@ -1,0 +1,10 @@
+no_resolve: true
+domain_suffix_set:
+  - reddit.com
+  - redd.it
+  - redditmedia.com
+  - redditstatic.com
+  - redditlist.com
+  - redditmail.com
+  - redditspace.com
+  - reddituploads.com
