@@ -1,0 +1,8 @@
+no_resolve: true
+domain_suffix_set:
+  - bilibili.com
+  - biliapi.net
+  - bilivideo.com
+  - hdslb.com
+  - biligame.com
+  - b23.tv
