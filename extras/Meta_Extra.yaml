@@ -1,0 +1,7 @@
+# Meta 系列补充规则集（Repcz Facebook.yaml 未覆盖部分）
+# facebook/instagram/whatsapp/messenger/meta.com/fbcdn/fbsbx 已由 Facebook.yaml 覆盖
+# meta.ai 在 AI_Extra.yaml（AI 组默认家宽，结果一致）
+no_resolve: true
+domain_suffix_set:
+  - threads.net
+  - threads.com
